@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator {
+    background: #1a1a1a;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 100%;
+}
+
+.display {
+    background: #0a0a0a;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.display-expression {
+    color: #888;
+    font-size: 18px;
+    min-height: 25px;
+    word-wrap: break-word;
+    text-align: right;
+}
+
+.display-result {
+    color: #fff;
+    font-size: 36px;
+    font-weight: 300;
+    text-align: right;
+    word-wrap: break-word;
+    min-height: 45px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 500;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.btn-number {
+    background: #2d2d2d;
+}
+
+.btn-number:hover {
+    background: #3d3d3d;
+}
+
+.btn-operator {
+    background: #ff9500;
+}
+
+.btn-operator:hover {
+    background: #ffaa33;
+}
+
+.btn-clear {
+    background: #a6a6a6;
+    color: #000;
+}
+
+.btn-clear:hover {
+    background: #b8b8b8;
+}
+
+.btn-equals {
+    background: #ff9500;
+    grid-column: span 1;
+}
+
+.btn-equals:hover {
+    background: #ffaa33;
+}
+
+@media (max-width: 480px) {
+    .calculator {
+        padding: 15px;
+    }
+    
+    .btn {
+        padding: 15px;
+        font-size: 20px;
+    }
+    
+    .display-result {
+        font-size: 28px;
+    }
+}
+
